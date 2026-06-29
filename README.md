@@ -1,4 +1,4 @@
-### Hi, I am Norbert Micheľ 👋
+## Hi, I am Norbert Micheľ 👋
 
 - 📊 I am a **Data Analyst** passionate about turning data into actionable insights and solving complex optimization problems.
 - 🎓 I completed an accelerated **1-year Master's degree in Discrete Models and Algorithms**.
