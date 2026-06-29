@@ -3,10 +3,6 @@
 - 📊 I am a **Data Analyst** passionate about turning data into actionable insights and solving complex optimization problems.
 - 🎓 I completed an accelerated **1-year Master's degree in Discrete Models and Algorithms**.
 - 💡 My technical interests include graph theory, computation complexity, and leveraging Large Language Models (LLMs) for smart scheduling.
-- 🛠️ I have hands-on experience developing with Python, working with SQL databases, and building data-driven projects.
-
-## Connect with me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME)
 
 ## Languages and Tools:
 <p align="left">
