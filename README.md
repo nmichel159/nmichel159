@@ -1,8 +1,13 @@
-# Hi, I am Norbert Micheľ 👋
+### Hi, I am Norbert Micheľ 👋
+
 - 📊 I am a **Data Analyst** passionate about turning data into actionable insights and solving complex optimization problems.
 - 🎓 I completed an accelerated **1-year Master's degree in Discrete Models and Algorithms**.
 - 💡 My technical interests include graph theory, computation complexity, and leveraging Large Language Models (LLMs) for smart scheduling.
-## Languages and Tools:
+
+<br>
+
+### Languages and Tools:
+
 <p align="left">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> &nbsp;
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> &nbsp;
